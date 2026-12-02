@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Special Design</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/master.css" />
+  </head>
+  <body>
+    <div class="setting-box">
+      <div class="gear"><i class="fa-solid fa-gear"></i></div>
+      <div class="setting-container">
+        <h4>Colors</h4>
+        <ul class="color-list">
+          <li class="active" data-color="#991c1f"></li>
+          <li data-color="#ffeb3b"></li>
+          <li data-color="#03a9f4"></li>
+          <li data-color="#673ab7"></li>
+          <li data-color="#4caf50"></li>
+        </ul>
+        <h4>Random Background</h4>
+        <div class="random-background">
+          <span class="yes active" data-background="yes">Yes</span>
+          <span class="no" data-background="no">No</span>
+        </div>
+        <h4>Show Bullets</h4>
+        <div class="show-bullets">
+          <span class="yes active" data-bullets="yes">Yes</span>
+          <span class="no" data-bullets="no">No</span>
+        </div>
+        <button class="reset">Reset Options</button>
+      </div>
+    </div>
+    <!-- start nav bullets -->
+    <div class="nav-bullets">
+      <div class="bullet" data-section=".about-us">
+        <div class="text-bullet">About Us</div>
+      </div>
+      <div class="bullet" data-section=".our-skiils">
+        <div class="text-bullet">Our Skiils</div>
+      </div>
+      <div class="bullet" data-section=".our-gallery">
+        <div class="text-bullet">Our Gallery</div>
+      </div>
+      <div class="bullet" data-section=".time-line">
+        <div class="text-bullet">Time Line</div>
+      </div>
+      <div class="bullet" data-section=".our-feature">
+        <div class="text-bullet">Our Feature</div>
+      </div>
+      <div class="bullet" data-section=".testimonials">
+        <div class="text-bullet">Testimonials</div>
+      </div>
+    </div>
+    <!-- end nav bullets -->
+    <!-- start landing page -->
+    <div class="landing-page">
+      <div class="overlay"></div>
+      <div class="container">
+        <header>
+          <div class="logo">Special Design</div>
+          <div class="container-links">
+            <ul class="links">
+              <li><a href="#about-us">About</a></li>
+              <li><a href="#our-skiils">Skills</a></li>
+              <li><a href="#our-gallery">Gallery</a></li>
+              <li><a href="#time-line">Timeline</a></li>
+              <li><a href="#our-feature">features</a></li>
+              <li><a href="#testimonials">Testimonials</a></li>
+            </ul>
+            <div class="burger-menu">
+              <i class="fa-solid fa-bars"></i>
+            </div>
+          </div>
+        </header>
+      </div>
+      <div class="introduction-text">
+        <h1>We Are <span>Creative</span> Agency</h1>
+        <p>
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fugiat eum
+          eius qui sint culpa quod? Provident deserunt obcaecati totam dolore!
+        </p>
+      </div>
+    </div>
+    <!-- end landing page -->
+    <!-- start about us -->
+    <div id="about-us" class="about-us">
+      <div class="container">
+        <div class="about-info">
+          <h2>About Us</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam
+            repellat impedit inventore molestiae doloribus distinctio fugit
+            quam, iste quo consequuntur blanditiis veniam suscipit, provident
+            error exercitationem temporibus voluptatibus doloremque sequi.
+          </p>
+        </div>
+        <div class="about-img">
+          <img src="imgs/about-us.jpg" alt="about-us" />
+        </div>
+      </div>
+    </div>
+    <!-- end about us -->
+    <!-- start our skills -->
+    <div id="our-skiils" class="our-skiils">
+      <div class="container">
+        <h2>Our Skills</h2>
+        <div class="row-skill">
+          <div class="skill-name">HTML</div>
+          <div class="skill-progress"><span data-progress="78%"></span></div>
+        </div>
+        <div class="row-skill">
+          <div class="skill-name">CSS</div>
+          <div class="skill-progress"><span data-progress="87%"></span></div>
+        </div>
+        <div class="row-skill">
+          <div class="skill-name">javascript</div>
+          <div class="skill-progress"><span data-progress="80%"></span></div>
+        </div>
+        <div class="row-skill">
+          <div class="skill-name">python</div>
+          <div class="skill-progress"><span data-progress="56%"></span></div>
+        </div>
+        <div class="row-skill">
+          <div class="skill-name">Sql</div>
+          <div class="skill-progress"><span data-progress="89%"></span></div>
+        </div>
+        <div class="row-skill">
+          <div class="skill-name">C++</div>
+          <div class="skill-progress"><span data-progress="90%"></span></div>
+        </div>
+      </div>
+    </div>
+    <!-- end our skills -->
+    <!-- start our gallery -->
+    <div id="our-gallery" class="our-gallery">
+      <div class="container">
+        <h2>Our Gallery</h2>
+        <div class="box-gallery">
+          <img src="imgs/01.jpg" alt="gallery one" />
+          <img src="imgs/02.jpg" alt="" />
+          <img src="imgs/03.jpg" alt="gallery three" />
+          <img src="imgs/04.jpg" alt="" />
+          <img src="imgs/05.jpg" alt="gallery five" />
+          <img src="imgs/06.png" alt="gallery sex" />
+          <img src="imgs/07.jpg" alt="" />
+          <img src="imgs/08.jpg" alt="" />
+          <img src="imgs/09.jpg" alt="gallery nine" />
+          <img src="imgs/10.jpg" alt="gallery ten" />
+        </div>
+      </div>
+    </div>
+    <!-- end our gallery -->
+    <!-- start time line -->
+    <div id="time-line" class="time-line">
+      <div class="container">
+        <div class="year">2020</div>
+        <div class="container-time-line left">
+          <div class="box-time-line">
+            <h3>Heading Time Line</h3>
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+              Laudantium et corporis officiis tempora cum repudiandae modi
+              asperiores, quidem officia fugit quam nostrum! Nesciunt autem
+              mollitia, temporibus totam dignissimos asperiores dolorum!
+            </p>
+          </div>
+        </div>
+        <div class="container-time-line right">
+          <div class="box-time-line">
+            <h3>Heading Time Line</h3>
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+              Laudantium et corporis officiis tempora cum repudiandae modi
+              asperiores, quidem officia fugit quam nostrum! Nesciunt autem
+              mollitia, temporibus totam dignissimos asperiores dolorum!
+            </p>
+          </div>
+        </div>
+        <div class="year">2022</div>
+        <div class="container-time-line left">
+          <div class="box-time-line">
+            <h3>Heading Time Line</h3>
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+              Laudantium et corporis officiis tempora cum repudiandae modi
+              asperiores, quidem officia fugit quam nostrum! Nesciunt autem
+              mollitia, temporibus totam dignissimos asperiores dolorum!
+            </p>
+          </div>
+        </div>
+        <div class="container-time-line right">
+          <div class="box-time-line">
+            <h3>Heading Time Line</h3>
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+              Laudantium et corporis officiis tempora cum repudiandae modi
+              asperiores, quidem officia fugit quam nostrum! Nesciunt autem
+              mollitia, temporibus totam dignissimos asperiores dolorum!
+            </p>
+          </div>
+        </div>
+        <div class="year">2026</div>
+        <div class="container-time-line left">
+          <div class="box-time-line">
+            <h3>Heading Time Line</h3>
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+              Laudantium et corporis officiis tempora cum repudiandae modi
+              asperiores, quidem officia fugit quam nostrum! Nesciunt autem
+              mollitia, temporibus totam dignissimos asperiores dolorum!
+            </p>
+          </div>
+        </div>
+        <div class="container-time-line right">
+          <div class="box-time-line">
+            <h3>Heading Time Line</h3>
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+              Laudantium et corporis officiis tempora cum repudiandae modi
+              asperiores, quidem officia fugit quam nostrum! Nesciunt autem
+              mollitia, temporibus totam dignissimos asperiores dolorum!
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end time line -->
+    <!-- start our features -->
+    <div id="our-feature" class="our-feature">
+      <div class="container">
+        <h2>Our Features</h2>
+        <div class="container-features">
+          <div class="feat">
+            <img src="imgs/Icon_01.png" alt="Icon" />
+            <h3>Development</h3>
+            <p>
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Natus
+              accusamus quisquam ullam, voluptates dolor voluptas.
+            </p>
+          </div>
+
+          <div class="feat">
+            <img src="imgs/Icon_02.png" alt="Icon" />
+            <h3>Development</h3>
+            <p>
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Natus
+              accusamus quisquam ullam, voluptates dolor voluptas.
+            </p>
+          </div>
+          <div class="feat">
+            <img src="imgs/Icon_03.png" alt="Icon" />
+            <h3>Development</h3>
+            <p>
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Natus
+              accusamus quisquam ullam, voluptates dolor voluptas.
+            </p>
+          </div>
+          <div class="feat">
+            <img src="imgs/Icon_04.png" alt="Icon" />
+            <h3>Development</h3>
+            <p>
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Natus
+              accusamus quisquam ullam, voluptates dolor voluptas.
+            </p>
+          </div>
+          <div class="feat">
+            <img src="imgs/Icon_05.png" alt="Icon" />
+            <h3>Development</h3>
+            <p>
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Natus
+              accusamus quisquam ullam, voluptates dolor voluptas.
+            </p>
+          </div>
+          <div class="feat">
+            <img src="imgs/Icon_06.png" alt="Icon" />
+            <h3>Development</h3>
+            <p>
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Natus
+              accusamus quisquam ullam, voluptates dolor voluptas.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end our features -->
+    <!-- start testimonials -->
+    <div id="testimonials" class="testimonials">
+      <div class="container">
+        <h2>Testimonials</h2>
+        <div class="box-ts">
+          <div class="ts">
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Consequuntur, omnis?
+            </p>
+            <div class="info">
+              <img src="imgs/team-01.png" alt="team" />
+              <div class="datails">
+                <h4>Mahmoud Nabil</h4>
+                <span>CEO Company</span>
+              </div>
+            </div>
+          </div>
+          <div class="ts">
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Consequuntur, omnis?
+            </p>
+            <div class="info">
+              <img src="imgs/team-02.png" alt="team" />
+              <div class="datails">
+                <h4>Ola Mohamed</h4>
+                <span>CEO Company</span>
+              </div>
+            </div>
+          </div>
+          <div class="ts">
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Consequuntur, omnis?
+            </p>
+            <div class="info">
+              <img src="imgs/team-01.png" alt="team" />
+              <div class="datails">
+                <h4>Ahmed Nabil</h4>
+                <span>CEO Company</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end testimonials -->
+    <!-- start contact us -->
+    <div class="contact-us">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <form>
+          <div class="right">
+            <input type="text" placeholder="Your Name" />
+            <input type="tel" placeholder="Your Phone" />
+            <input type="email" placeholder="Your Email" />
+            <input type="text" placeholder="Subject" />
+          </div>
+          <div class="left">
+            <textarea placeholder="Your Message"></textarea>
+            <input type="submit" value="Send" />
+          </div>
+        </form>
+      </div>
+    </div>
+    <!-- end contact us -->
+    <!-- start footer -->
+    <footer>Created By <span>Mahmoud Nabil</span></footer>
+    <!-- end footer -->
+
+    <script src="js/master.js"></script>
+  </body>
+</html>
